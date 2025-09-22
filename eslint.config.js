@@ -88,12 +88,13 @@ export default tseslint.config(
         ...globals.jest,
       },
       parserOptions: {
-        project: true,
+        project: "./tsconfig.test.json",
         tsconfigRootDir: import.meta.dirname,
       },
     },
     rules: {
       // === Relax rules for test files ===
+      "@typescript-eslint/no-explicit-any": "off",
       "@typescript-eslint/no-unsafe-assignment": "off",
       "@typescript-eslint/no-unsafe-call": "off",
       "@typescript-eslint/no-unsafe-member-access": "off",
